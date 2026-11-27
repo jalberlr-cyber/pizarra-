@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sena-green: #39A900;
+    --sena-green-dark: #2c8200;
+    --sena-green-light: #4cc912;
+    --sena-blue: #00324D;
+    --sena-blue-dark: #001f30;
+    --sena-blue-light: #00507a;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #0f172a;
+    background-color: #f8fafc;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* Universal crisp visibility for inputs, textareas and selects across all modals, panels and search bars */
+  input, textarea, select {
+    font-family: inherit;
+    color: #0f172a !important;
+  }
+
+  /* Clear, WCAG AA compliant placeholders for all light inputs */
+  input::placeholder,
+  textarea::placeholder {
+    color: #64748b !important;
+    opacity: 1 !important;
+  }
+
+  /* Support light text on dark background inputs (e.g., login portal, dark modals) */
+  input.bg-slate-900,
+  input.bg-slate-950,
+  input.bg-slate-800,
+  textarea.bg-slate-900,
+  textarea.bg-slate-950,
+  textarea.bg-slate-800,
+  select.bg-slate-900,
+  select.bg-slate-950,
+  input[class*="bg-slate-9"],
+  input[class*="bg-slate-8"],
+  textarea[class*="bg-slate-9"],
+  textarea[class*="bg-slate-8"],
+  select[class*="bg-slate-9"],
+  input[class*="text-white"],
+  textarea[class*="text-white"],
+  select[class*="text-white"],
+  input[class*="text-slate-1"],
+  input[class*="text-slate-2"] {
+    color: #f8fafc !important;
+  }
+
+  /* Soft readable placeholders for dark inputs */
+  input[class*="bg-slate-9"]::placeholder,
+  input[class*="bg-slate-8"]::placeholder,
+  textarea[class*="bg-slate-9"]::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1 !important;
+  }
+}
+
+@media print {
+  header, .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "SENA Wall - Muro Colaborativo de Evidencias",
+  "description": "Plataforma institucional SENA tipo Padlet para publicar, organizar, personalizar y evaluar evidencias de aprendizaje, guías didácticas y material multimedia con opción de congelar muros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
